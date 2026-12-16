@@ -1,6 +1,6 @@
 # Análise das fontes (16/12/2026)
 
-Cinco fontes entregues pelo Nei: três vídeos do YouTube e dois PDFs internos da INEMA. Vídeos baixados e transcritos
+Cinco fontes entregues pelo Nei: três vídeos do YouTube e dois PDFs internos da ARCKHÉ AI. Vídeos baixados e transcritos
 pelo inemavox (Whisper large-v3, local); transcrições em `fontes/videos/<id>/trans/` (fora do git). Os vídeos servem só
 para análise: nenhuma imagem ou áudio deles entra no vídeo ou no guia.
 
@@ -49,11 +49,11 @@ para análise: nenhuma imagem ou áudio deles entra no vídeo ou no guia.
   soberania, sem regulação global; os EUA rejeitam novas regras.
 - **Para o projeto:** dá a escala mundial e o equilíbrio — nem pânico, nem descaso: preparo.
 
-## 4. PDF "Ataques a bancos e serviços essenciais" (INEMA, panorama de 15/12/2026, 3 páginas)
+## 4. PDF "Ataques a bancos e serviços essenciais" (ARCKHÉ AI, panorama de 15/12/2026, 3 páginas)
 
 Panorama Brasil + mundo, cascata de impacto (banco → compras recusadas; energia → serviços fora; transporte → atraso;
 hospital → ambulância desviada), tabela de impacto por duração (24 h / 7 dias / 30 dias) e o **índice de autonomia
-AC0–AC7**. Termina com um exemplo de teste para a operação da própria INEMA.
+AC0–AC7**. Termina com um exemplo de teste para a operação da própria ARCKHÉ AI.
 
 **Correções feitas na checagem** (detalhe em `verificacao-noticias.md`):
 - Einstein: a confirmação do 2º ataque é de **09–10/12**, não 02/12.
@@ -64,12 +64,12 @@ AC0–AC7**. Termina com um exemplo de teste para a operação da própria INEMA
   prejuízo financeiro.
 - Singapura: seis organizações de saúde (não sistemas do Ministério).
 
-## 5. PDF "PCN, PCV e Continuidade Digital" (INEMA, proposta de 15/12/2026, 3 páginas)
+## 5. PDF "PCN, PCV e Continuidade Digital" (ARCKHÉ AI, proposta de 15/12/2026, 3 páginas)
 
 PCN (negócios), PCV (vida — proposta conceitual, sem padronização) e PCD (digital), comparação em 10 dimensões, cinco
 níveis de maturidade NC1–NC5 e o **teste de ausência** (24 h → permanente). Pergunta-chave: "se eu desaparecer amanhã,
 por quanto tempo a empresa continua?" e "se eu não puder decidir, como minha família continua vivendo?".
-Os dados internos da operação da INEMA citados no PDF ficam fora do material público.
+Os dados internos da operação da ARCKHÉ AI citados no PDF ficam fora do material público.
 
 ## Síntese: o que o primeiro degrau precisa dizer
 

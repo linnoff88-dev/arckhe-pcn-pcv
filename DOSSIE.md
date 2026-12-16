@@ -90,7 +90,7 @@ ataque; que o G20 aprovou regulação de IA; que existe uma ofensiva coordenada 
 Consciência sem plano vira medo. O passo seguinte é responder, para a empresa (**PCN**, Plano de Continuidade dos
 Negócios) e para a casa (**PCV**, Plano de Continuidade da Vida): *quantos dias cada coisa essencial funciona sem o
 fornecedor de sempre?* Veja `PLANO.md` (índice de autonomia AC0–AC7, alternativas e o teste de ausência) e as folhas
-para imprimir do [Kit Continuidade](https://inematds.github.io/continuidade-ciber/guia/).
+para imprimir do [Kit Continuidade](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/).
 
 ---
-Fontes primárias e cópias das páginas: `fontes/`. Material educativo, gratuito (INEMA.CLUB). Não é consultoria.
+Fontes primárias e cópias das páginas: `fontes/`. Material educativo, gratuito (ARCKHÉ AI). Não é consultoria.

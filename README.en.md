@@ -1,6 +1,6 @@
 # PCN and PCV — how many days can your business and household keep going?
 
-[![PCN and PCV: how many days can you keep going?](guia/assets/banner-en.jpg)](https://inematds.github.io/pcn-pcv/guia/en/)
+[![PCN and PCV: how many days can you keep going?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ A free, two-part resource about the attacks that disrupted banks, ports, and hos
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://inematds.github.io/pcn-pcv/guia/en/**
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/en/**
 
 ## To get started, paste this into your AI chatbot
 
 ```
-Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-pcv . First, explain what is happening in plain language and in 5 lines, distinguishing confirmed facts from reports. Then help me build my plan: ask whether it’s for my household (PCV) or my business (PCN), and ask one question at a time about what I depend on (banking, Pix, electricity, internet, water, food, medication, documents, cloud services, people). For each item, suggest an alternative and help me assign an autonomy rating from AC0 to AC7. Don’t make up numbers: if I don’t know, write "test". At the end, give me a printable table and a step-by-step plan for a 24-hour test.
+Read DOSSIE.md and PLANO.md from the repository https://github.com/linnoff88-dev/arckhe-pcn-pcv . First, explain what is happening in plain language and in 5 lines, distinguishing confirmed facts from reports. Then help me build my plan: ask whether it’s for my household (PCV) or my business (PCN), and ask one question at a time about what I depend on (banking, Pix, electricity, internet, water, food, medication, documents, cloud services, people). For each item, suggest an alternative and help me assign an autonomy rating from AC0 to AC7. Don’t make up numbers: if I don’t know, write "test". At the end, give me a printable table and a step-by-step plan for a 24-hour test.
 ```
 
 ## Contents
@@ -36,9 +36,9 @@ Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-
 
 ## Related tools
 
-- Printable worksheets and plan checker — [Continuity Kit](https://inematds.github.io/continuidade-ciber/guia/)
-- Business security — [Free security audit](https://inematds.github.io/auditoria-seguranca/guia/)
-- LCP for your family: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/en/)
+- Printable worksheets and plan checker — [Continuity Kit](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/)
+- Business security — [Free security audit](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/)
+- LCP for your family: [Caminho Seguro](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/en/)
 
 ---
 
@@ -53,11 +53,11 @@ Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-
 | 3 | Verify each news article and find its original URL | research → `fontes/verificacao-noticias.md` | 🧠 |
 | 4 | Take screenshots and save the text of each page | `bash tools/prints.sh fontes/urls.tsv fontes/prints-brutos` and `node tools/prints-limpos.mjs fontes/urls.tsv fontes/prints` | ⚙️ |
 | 5 | Write the analysis, dossier, and plan with the labels | `fontes/ANALISE.md`, `DOSSIE.md`, `PLANO.md` | 🧠 |
-| 6 | Create the PT/EN/ES guide to the INEMA standard | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pcn-pcv --monta` / `--idiomas`; `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py pcn-pcv` | 🧠 |
+| 6 | Create the PT/EN/ES guide to the ARCKHÉ AI standard | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pcn-pcv --monta` / `--idiomas`; `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py pcn-pcv` | 🧠 |
 | 7 | Independent review | New agent following the `revisor-independente.md` runbook | 🤖 |
 | 8 | Publish the guide | `git push` (GitHub Pages via Actions) | 🧠 |
 | 9 | Produce a 16:9 + 9:16 explainer video for lives1 and lives4 (brief → avatar in HeyGen Studio → visuals → delivery) | `systemd-run --user --unit=pcn-pcv-video bash tools/video.sh ~/projetos/output/pcn-pcv-ev video/pedido.txt` | ⚙️ + 🤖 |
-| 10 | Update the inema.club portal and add a topic in INEMA.INFRA (Telegram) | `atualiza-portal` and `postar-telegram` skills | 🧠 |
+| 10 | Update the arckhe portal and add a topic in ARCKHÉ AI.INFRA (Telegram) | `atualiza-portal` and `postar-telegram` skills | 🧠 |
 | 11 | Link the published video to the guide | `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> pcn-pcv --tipo explicativo` | ⚙️ |
 
 ## Technical setup
@@ -71,4 +71,4 @@ The resource consists of written documents and requires no installation. To rebu
 
 ## Notice
 
-Free and open educational material (INEMA.CLUB). The screenshots are from publicly available articles and credit the original outlets. This material does not replace professional technical, legal, or insurance advice.
+Free and open educational material (ARCKHÉ AI). The screenshots are from publicly available articles and credit the original outlets. This material does not replace professional technical, legal, or insurance advice.

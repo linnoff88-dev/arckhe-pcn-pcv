@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCN y PCV — ¿Cuántos días aguantan tu empresa y tu hogar sin servicios bancarios, internet ni electricidad?</title>
 <meta name="description" content="Los ataques ya afectan a bancos, puertos y hospitales. El informe incluye una captura de cada noticia y un plan para tu empresa (PCN) y otro para tu hogar (PCV). Gratis.">
 <meta property="og:title" content="Los ataques paralizan bancos. ¿Cuántos días aguantas?">
-<meta property="og:description" content="El informe reúne los ataques de noviembre y diciembre de 2026 con capturas de las noticias. Incluye el PCN para tu empresa y el PCV para tu hogar. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/pcn-pcv/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/pcn-pcv/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/pcn-pcv/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/pcn-pcv/guia/es/">
+<meta property="og:description" content="El informe reúne los ataques de noviembre y diciembre de 2026 con capturas de las noticias. Incluye el PCN para tu empresa y el PCV para tu hogar. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -301,7 +302,7 @@
 .cena-pcd .corte{padding:8px 12px;border-radius:12px;background:#dc262622;color:#ef4444;font-weight:700}
 .cena-pcd .nos{display:grid;gap:8px;padding-left:18px;border-left:3px solid var(--amb)}
 .selo{display:inline-block;font:700 .7rem Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:.15em .55em;border-radius:6px;vertical-align:1px}
-.selo.ok{background:#16a34a22;color:#16a34a}.selo.rel{background:#eab30833;color:#a16207}.selo.ale{background:#dc262622;color:#dc2626}
+.selo.ok{background:#16a34a22;color:#16a34a}.selo.rel{background:#6c67bd33;color:#6C67BD}.selo.ale{background:#dc262622;color:#dc2626}
 .prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:18px 0}
 .prints figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
 .prints img{display:block;width:100%;height:auto;aspect-ratio:900/540;object-fit:cover;object-position:top}
@@ -319,9 +320,7 @@
   <span class="marca">
     <a class="logo" href="#top">🛡️ PCN y PCV</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Los 3 planes</a><a href="#importantes">Los hechos</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -363,7 +362,7 @@
 <p class="mut">También hay un tercer plan más breve que conecta los dos: el PCD (Plan de Continuidad Digital), para archivos, cuentas y contraseñas.</p>
 <p class="mut">Primer paso: conocer los hechos. Segundo paso: preparar el plan y ponerlo a prueba. Es material educativo, no asesoría.</p>
 <h2 style="margin-top:44px">Qué son el PCN y el PCV</h2>
-<p class="sub">El PCN es el Plan de Continuidad del Negocio. Las empresas lo usan desde hace décadas para definir qué debe seguir funcionando, quién toma las decisiones y cómo actuar ante una falla. El PCV, o Plan de Continuidad de la Vida, lleva la misma idea al hogar: ¿cuántos días puede arreglárselas tu familia sin el banco, internet, electricidad, agua o el medicamento que usa habitualmente? (El PCV es una propuesta de INEMA que todavía no tiene una norma oficial.)</p>
+<p class="sub">El PCN es el Plan de Continuidad del Negocio. Las empresas lo usan desde hace décadas para definir qué debe seguir funcionando, quién toma las decisiones y cómo actuar ante una falla. El PCV, o Plan de Continuidad de la Vida, lleva la misma idea al hogar: ¿cuántos días puede arreglárselas tu familia sin el banco, internet, electricidad, agua o el medicamento que usa habitualmente? (El PCV es una propuesta de ARCKHÉ AI que todavía no tiene una norma oficial.)</p>
 
 <p class="analogia"><b>Como en el día a día:</b> la llanta de repuesto del auto. Nadie espera a que se pinche una llanta para comprar el repuesto. Y si nunca revisas la presión del repuesto, quizá no te sirva cuando lo necesites. Por eso el último paso es poner el plan a prueba.</p>
 </div></div></section>
@@ -480,7 +479,7 @@
 <p class="num">Plan 3</p>
 <h3>PCD — Plan de Continuidad Digital</h3>
 <p class="bom">Garantiza que tus archivos, sistemas y accesos se puedan seguir usando sin internet y sin depender de ti.</p>
-<p>Reúne las contraseñas, los pasos para recuperar las cuentas, las copias fuera de la nube y los programas indispensables. También define quién puede quedar a cargo. Es el plan que propone INEMA para conectar el PCN y el PCV.</p>
+<p>Reúne las contraseñas, los pasos para recuperar las cuentas, las copias fuera de la nube y los programas indispensables. También define quién puede quedar a cargo. Es el plan que propone ARCKHÉ AI para conectar el PCN y el PCV.</p>
 <p class="analogia">Si hoy se bloquea la cuenta, ¿qué pierdes y quién puede entrar?</p>
 <ul class="chips"><li>copia fuera de la nube</li><li>contraseñas y recuperación de cuentas</li><li>IA instalada en la computadora</li></ul>
 </div>
@@ -572,14 +571,14 @@
 </tbody>
 </table>
 </div>
-<p class="mut">INEMA evaluó posibles escenarios para ayudarte a planificar. Los niveles son cualitativos y no se basan en mediciones ni representan un pronóstico.</p>
+<p class="mut">ARCKHÉ AI evaluó posibles escenarios para ayudarte a planificar. Los niveles son cualitativos y no se basan en mediciones ni representan un pronóstico.</p>
 </div>
 </div></section>
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de empezar</p>
 <h2>Qué necesitas y qué no promete este plan</h2>
-<p class="sub"><strong>Puedes hacerlo sin computadora.</strong> Las tablas están en el <a href="https://github.com/inematds/pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">plan</a> y caben en una hoja.</p>
+<p class="sub"><strong>Puedes hacerlo sin computadora.</strong> Las tablas están en el <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">plan</a> y caben en una hoja.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Necesitas</h3>
@@ -614,13 +613,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee DOSSIE.md y PLANO.md del repositorio https://github.com/inematds/pcn-pcv . Primero, explícame en 5 líneas y con palabras sencillas qué está pasando. Distingue los hechos confirmados de lo que se ha reportado. Después, ayúdame a preparar mi plan. Pregúntame si es para mi hogar (PCV) o para mi empresa (PCN). Luego hazme una pregunta a la vez sobre aquello de lo que dependo (banco, Pix, electricidad, internet, agua, comida, medicamentos, documentos, servicios en la nube y personas). Para cada elemento, sugiere una alternativa y ayúdame a asignarle un puntaje de autonomía de AC0 a AC7. Si no sé el puntaje, escribe "probar". No inventes números. Al final, dame una tabla para imprimir y los pasos para hacer una prueba de 24 horas.</pre>
+<pre id="pedidoTxt">Lee DOSSIE.md y PLANO.md del repositorio https://github.com/linnoff88-dev/arckhe-pcn-pcv . Primero, explícame en 5 líneas y con palabras sencillas qué está pasando. Distingue los hechos confirmados de lo que se ha reportado. Después, ayúdame a preparar mi plan. Pregúntame si es para mi hogar (PCV) o para mi empresa (PCN). Luego hazme una pregunta a la vez sobre aquello de lo que dependo (banco, Pix, electricidad, internet, agua, comida, medicamentos, documentos, servicios en la nube y personas). Para cada elemento, sugiere una alternativa y ayúdame a asignarle un puntaje de autonomía de AC0 a AC7. Si no sé el puntaje, escribe "probar". No inventes números. Al final, dame una tabla para imprimir y los pasos para hacer una prueba de 24 horas.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entender el tema?</h3><p class="mut">Lee el <a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">expediente completo</a>. Para tu empresa, haz la <a href="https://inematds.github.io/auditoria-seguranca/guia/" target="_blank" rel="noopener">auditoría de seguridad gratis</a>.</p></div>
-<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">En el repositorio <a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">github.com/inematds/pcn-pcv</a> encontrarás los textos y las tablas. No hace falta instalar nada. Las hojas para imprimir están en el <a href="https://inematds.github.io/continuidade-ciber/guia/" target="_blank" rel="noopener">Kit de continuidad</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/inematds/pcn-pcv/blob/main/README.es.md" target="_blank" rel="noopener">README</a> encontrarás las fuentes, las capturas de pantalla y cómo se verificó cada noticia.</p></div>
+<div class="bloco"><h3>¿Solo quieres entender el tema?</h3><p class="mut">Lee el <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">expediente completo</a>. Para tu empresa, haz la <a href="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/" target="_blank" rel="noopener">auditoría de seguridad gratis</a>.</p></div>
+<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">En el repositorio <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-pcn-pcv</a> encontrarás los textos y las tablas. No hace falta instalar nada. Las hojas para imprimir están en el <a href="https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/" target="_blank" rel="noopener">Kit de continuidad</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/README.es.md" target="_blank" rel="noopener">README</a> encontrarás las fuentes, las capturas de pantalla y cómo se verificó cada noticia.</p></div>
 </div>
 </div></div></section>
 
@@ -644,7 +643,7 @@
 <div class="numero"><b>1 mes</b><span>después del incidente cibernético, el hospital Monadnock, en Estados Unidos, todavía desviaba ambulancias (EMS1/New Hampshire Union Leader, 9 de diciembre de 2026).</span></div>
 <div class="numero"><b>10×</b><span>la cantidad de ataques, según dijo el primer ministro de Canadá, Mark Carney, en el G20 (ANI, 15 de diciembre de 2026).</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Todas las fuentes están en el <a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">dossier</a>, con su enlace, captura de pantalla y sello. Verificación del 16 de diciembre de 2026.</p>
+<p class="sub" style="font-size:.93rem">Todas las fuentes están en el <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">dossier</a>, con su enlace, captura de pantalla y sello. Verificación del 16 de diciembre de 2026.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -662,18 +661,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Si mañana dejaran de funcionar el banco e internet, ¿cuántos días aguantaría tu hogar?</h2>
-<p>El informe y la guía del PCN y el PCV están disponibles gratis en inema.club, directamente en internet.</p>
+<p>El informe y la guía del PCN y el PCV están disponibles gratis en arckhe, directamente en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">El informe con los hechos</a><a href="https://github.com/inematds/pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">El plan paso a paso</a><a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">El informe con los hechos</a><a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">El plan paso a paso</a><a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>PCN y PCV · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">GitHub</a>
+    <span>PCN y PCV · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-pcn-pcv" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

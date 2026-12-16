@@ -9,8 +9,8 @@ sua empresa (PCN) e na sua casa (PCV). Material educativo, não é consultoria.
   recuperar recursos, o que volta primeiro. Pergunta-chave: *se eu sumir amanhã, por quanto tempo a empresa continua?*
 - **PCV — Plano de Continuidade da Vida.** A mesma lógica para a casa e a família: saúde, renda, comida, água, energia,
   documentos, acessos digitais e quem assume. *Se amanhã eu não puder decidir, como minha família continua vivendo?*
-  (PCV é uma proposta conceitual da INEMA; não tem a padronização que o PCN tem.)
-- **PCD — Plano de Continuidade Digital** (proposta INEMA). O pedaço que costura os dois: arquivos, contas, senhas e
+  (PCV é uma proposta conceitual da ARCKHÉ AI; não tem a padronização que o PCN tem.)
+- **PCD — Plano de Continuidade Digital** (proposta ARCKHÉ AI). O pedaço que costura os dois: arquivos, contas, senhas e
   recuperação de acesso, cópias fora da nuvem, programas indispensáveis e quem pode assumir. *Se a conta travar hoje, o
   que você perde e quem consegue entrar?*
 
@@ -82,13 +82,13 @@ autonomia observado · ação corretiva e data do novo teste. O primeiro serviç
 
 ## Ferramentas prontas
 
-- **Kit Continuidade** (folhas para imprimir + verificador): https://inematds.github.io/continuidade-ciber/guia/
-- **Caminho Seguro** (guia do PCV para a família): https://inematds.github.io/caminho-seguro/guia/
-- **Auditoria de segurança grátis para a empresa:** https://inematds.github.io/auditoria-seguranca/guia/
+- **Kit Continuidade** (folhas para imprimir + verificador): https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/
+- **Caminho Seguro** (guia do PCV para a família): https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/
+- **Auditoria de segurança grátis para a empresa:** https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/
 
 > A verdadeira autonomia é quando aquilo que você construiu continua existindo, funcionando e gerando valor mesmo na
 > sua ausência.
 
 ## Decisões
 
-- 16/12/2026 (Nei): manter como projeto separado. Próximo passo futuro: um evento no eventos.inema.pro juntando os projetos de continuidade (pcn-pcv, continuidade-ciber, caminho-seguro, auditoria-seguranca, hackeando-bancos, série tempestade).
+- 16/12/2026 (Nei): manter como projeto separado. Próximo passo futuro: um evento no eventos.arckhe.pro juntando os projetos de continuidade (pcn-pcv, continuidade-ciber, caminho-seguro, auditoria-seguranca, hackeando-bancos, série tempestade).

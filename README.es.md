@@ -1,6 +1,6 @@
 # PCN y PCV — ¿cuántos días aguantan tu empresa y tu casa?
 
-[![PCN y PCV: ¿cuántos días aguantas?](guia/assets/banner-es.jpg)](https://inematds.github.io/pcn-pcv/guia/es/)
+[![PCN y PCV: ¿cuántos días aguantas?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Un material gratuito en dos etapas sobre los ataques que, en noviembre y diciemb
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://inematds.github.io/pcn-pcv/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/es/**
 
 ## Para empezar, pega esto en tu IA
 
 ```
-Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-pcv . Primero explícame, con palabras sencillas y en 5 líneas, qué está pasando, distinguiendo los hechos confirmados de los relatos. Después ayúdame a preparar mi plan: pregúntame si es para mi casa (PCV) o para mi empresa (PCN) y hazme una pregunta a la vez sobre aquello de lo que dependo (banco, Pix, electricidad, internet, agua, comida, medicamentos, documentos, nube, personas). Para cada elemento, sugiere una alternativa y ayúdame a asignar una puntuación de autonomía de AC0 a AC7. No inventes cifras: cuando yo no sepa la respuesta, escribe «probar». Al final, entrégame una tabla para imprimir y los pasos de una prueba de 24 horas.
+Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/linnoff88-dev/arckhe-pcn-pcv . Primero explícame, con palabras sencillas y en 5 líneas, qué está pasando, distinguiendo los hechos confirmados de los relatos. Después ayúdame a preparar mi plan: pregúntame si es para mi casa (PCV) o para mi empresa (PCN) y hazme una pregunta a la vez sobre aquello de lo que dependo (banco, Pix, electricidad, internet, agua, comida, medicamentos, documentos, nube, personas). Para cada elemento, sugiere una alternativa y ayúdame a asignar una puntuación de autonomía de AC0 a AC7. No inventes cifras: cuando yo no sepa la respuesta, escribe «probar». Al final, entrégame una tabla para imprimir y los pasos de una prueba de 24 horas.
 ```
 
 ## Contenido
@@ -36,9 +36,9 @@ Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-p
 
 ## Herramientas relacionadas
 
-- Hojas para imprimir y verificador del plan: [Kit de Continuidad](https://inematds.github.io/continuidade-ciber/guia/)
-- Seguridad de la empresa: [Auditoría de seguridad gratuita](https://inematds.github.io/auditoria-seguranca/guia/)
-- PCV para la familia: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/es/)
+- Hojas para imprimir y verificador del plan: [Kit de Continuidad](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/)
+- Seguridad de la empresa: [Auditoría de seguridad gratuita](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/)
+- PCV para la familia: [Caminho Seguro](https://linnoff88-dev.github.io/arckhe-pcn-pcv/guia/es/)
 
 ---
 
@@ -53,11 +53,11 @@ Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-p
 | 3 | Verificar cada noticia y encontrar la URL original | búsqueda → `fontes/verificacao-noticias.md` | 🧠 |
 | 4 | Tomar las capturas y guardar el texto de cada página | `bash tools/prints.sh fontes/urls.tsv fontes/prints-brutos` y `node tools/prints-limpos.mjs fontes/urls.tsv fontes/prints` | ⚙️ |
 | 5 | Redactar el análisis, el dosier y el plan con los sellos | `fontes/ANALISE.md`, `DOSSIE.md`, `PLANO.md` | 🧠 |
-| 6 | Guía en PT/EN/ES con el estándar de INEMA | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pcn-pcv --monta` / `--idiomas`; `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py pcn-pcv` | 🧠 |
+| 6 | Guía en PT/EN/ES con el estándar de ARCKHÉ AI | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pcn-pcv --monta` / `--idiomas`; `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py pcn-pcv` | 🧠 |
 | 7 | Revisión independiente | Agente nuevo según el procedimiento de `revisor-independente.md` | 🤖 |
 | 8 | Publicar la guía | `git push` (GitHub Pages a través de Actions) | 🧠 |
 | 9 | Video explicativo en 16:9 + 9:16 en lives1 y lives4 (ficha → avatar en el estudio de HeyGen → elementos visuales → entrega) | `systemd-run --user --unit=pcn-pcv-video bash tools/video.sh ~/projetos/output/pcn-pcv-ev video/pedido.txt` | ⚙️ + 🤖 |
-| 10 | Portal inema.club y tema en INEMA.INFRA (Telegram) | skills `atualiza-portal` y `postar-telegram` | 🧠 |
+| 10 | Portal arckhe y tema en ARCKHÉ AI.INFRA (Telegram) | skills `atualiza-portal` y `postar-telegram` | 🧠 |
 | 11 | Vincular el video publicado con la guía | `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> pcn-pcv --tipo explicativo` | ⚙️ |
 
 ## Instalación técnica
@@ -71,4 +71,4 @@ No hay ningún programa que instalar: el material consta de textos. Para rehacer
 
 ## Aviso
 
-Material educativo, gratuito y abierto (INEMA.CLUB). Las capturas corresponden a noticias de acceso público y atribuyen cada una al medio que la publicó. No sustituye el asesoramiento técnico, jurídico ni de seguros.
+Material educativo, gratuito y abierto (ARCKHÉ AI). Las capturas corresponden a noticias de acceso público y atribuyen cada una al medio que la publicó. No sustituye el asesoramiento técnico, jurídico ni de seguros.
